@@ -1,0 +1,8 @@
+.img {
+    width: 300px;
+    height: 300px;
+    border: rgb(153, 229, 223) 2px solid;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 5px;
+}
